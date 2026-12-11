@@ -1,0 +1,222 @@
+@font-face {
+    font-family: "PressStart";
+    src: url("font/Press_Start_2P/PressStart2P-Regular.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    background: #111;
+    font-family: "PressStart", sans-serif;
+}
+
+#game {
+    position: relative;
+    width: 100%;
+    max-width: 31.25rem;
+    height: 100vh;
+    overflow: hidden;
+    background-image: url("img/backgroundImg.png");
+    background-size: cover;
+    background-position: center;
+    touch-action: none;
+}
+
+#startScreen {
+    position: absolute;
+    z-index: 100;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 6%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2vh;
+    background: rgba(0, 0, 0, .58);
+    text-align: center;
+}
+
+#logo {
+    width: 100%;
+    max-width: 27rem;
+    max-height: 34vh;
+    object-fit: contain;
+}
+
+#startScreen button {
+    padding: 0.8rem 1rem;
+    border: 0.15rem solid #ffe39a;
+    border-radius: 6%;
+    background: #a91520;
+    color: #fff3cc;
+    font-family: "PressStart", sans-serif;
+    font-size: 2rem;
+    text-shadow: 0 .1rem .2rem #4c0909;
+    box-shadow: 0 .3rem 0 #4e0b0b;
+    cursor: pointer;
+}
+
+#hud {
+    position: absolute;
+    z-index: 20;
+    top: 2vh;
+    left: 0;
+    display: flex;
+    width: 100%;
+    padding: 0 3%;
+    align-items: center;
+    gap: 2%;
+}
+
+#scoreBox {
+    display: flex;
+    width: 40%;
+    padding: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #f1cf82;
+    border-radius: 5%;
+    background-image: url("img/backgroundTexture.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: #fff8e6;
+    font-size: 2rem;
+}
+
+#timeBox {
+    display: flex;
+    width: 40%;
+    padding: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #f1cf82;
+    border-radius: 5%;
+    background-image: url("img/backgroundTexture.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: #fff8e6;
+    font-size: 2rem;
+}
+
+#scoreBox img {
+    width: 3rem;
+    height: auto;
+}
+
+#timeBox img {
+    width: 4rem;
+    height: auto;
+}
+
+#musicBtn {
+    width: 3.75rem;
+    height: auto;
+    cursor: pointer;
+}
+
+#player {
+    position: absolute;
+    z-index: 10;
+    bottom: 2vh;
+    left: 50%;
+    width: 28%;
+    max-width: 9rem;
+    min-width: 7rem;
+    height: auto;
+    transform: translateX(-50%);
+}
+
+.item {
+    position: absolute;
+    z-index: 10;
+    width: 12%;
+    max-width: 3.75rem;
+    min-width: 2.5rem;
+    height: auto;
+    object-fit: contain;
+}
+
+.snowflakeEffect {
+    position: absolute;
+    z-index: 30;
+    width: 24px;
+    pointer-events: none;
+    animation: snowflakeFloat 700ms ease-out forwards;
+}
+
+@keyframes snowflakeFloat {
+    from {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: translate(8px, -18px) scale(.5);
+    }
+}
+
+#backgroundVideo {
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#highscore {
+    width: 90%;
+    padding: 0.6rem;
+    border: 2px solid #f1cf82;
+    border-radius: 3%;
+    background-image: url("img/backgroundTexture.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: #ffe28a;
+    font-size: 2rem;
+}
+
+#roundEndText {
+    width: 90%;
+    padding: 0.6rem;
+    border: 2px solid #f1cf82;
+    border-radius: 3%;
+    background-image: url("img/backgroundTexture.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: #ffe28a;
+    font-size: 1.2rem;
+    display: none;
+}
+
+@media (max-height: 36rem) {
+    #startScreen {
+        gap: 0.4rem;
+    }
+
+    #logo {
+        width: 50%;
+        max-height: 25vh;
+    }
+
+    #player {
+        width: 23%;
+    }
+}

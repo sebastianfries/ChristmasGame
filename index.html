@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Christmas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="game">
+
+        <video id="backgroundVideo" autoplay muted loop playsinline>
+            <source src="video/backgroundVideo.mp4" type="video/mp4">
+        </video>
+
+
+        <div id="startScreen">
+            <img id="logo" src="img/Logo.png">
+
+            <h2 id="roundEndText"></h2>
+
+            <h2 id="highscore">Highscore: <span id="highscoreValue">0</span></h2>
+
+            <button id="startButton" onclick="startGame()">START</button>
+        </div>
+
+        <div id="hud">
+
+            <div id="scoreBox">
+                <img src="img/Score.png">
+                <span id="score">100</span>
+            </div>
+
+            <img id="musicBtn" src="img/MusicOn.png">
+
+            <div id="timeBox">
+                <img src="img/clock.png">
+                <span id="timer">0</span>
+            </div>
+
+        </div>
+
+        <img id="player" src="img/player/PlayerImg1.png">
+
+    </div>
+
+    <audio id="music" loop>
+        <source src="audio/backgroundMusic.mp3">
+    </audio>
+    <audio id="hitSound">
+        <source src="audio/hitSound.mp3">
+    </audio>
+    <audio id="damageSound">
+        <source src="audio/damageSound.mp3">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
