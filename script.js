@@ -150,7 +150,7 @@ function endRound() {
         game.getElementsByClassName("item")[0].remove();
     }
 
-    document.getElementById("roundEndText").textContent = "Runde beendet! Score: ";
+    document.getElementById("roundEndText").textContent = "Runde beendet!";
     document.getElementById("roundEndText").style.display = "block";
     document.getElementById("startButton").textContent = "NEUE RUNDE";
     document.getElementById("startScreen").style.display = "flex";

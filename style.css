@@ -132,7 +132,7 @@ body {
 #player {
     position: absolute;
     z-index: 10;
-    bottom: 2vh;
+    bottom: 15vh;
     left: 50%;
     width: 28%;
     max-width: 9rem;
