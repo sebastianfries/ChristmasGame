@@ -59,8 +59,8 @@ body {
 }
 
 #instructions {
-    width: 100%;
-    max-height: 15vh;
+    width: 110%;
+    max-width: 15rem;
     margin-top: -7vh;
     object-fit: contain;
 }
