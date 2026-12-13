@@ -52,16 +52,17 @@ body {
 }
 
 #logo {
-    width: 100%;
-    max-width: 27rem;
-    max-height: 34vh;
+    width: 80%;
+    max-width: 20rem;
+    max-height: 22vh;
     object-fit: contain;
 }
 
 #instructions {
-    width: 110%;
-    max-width: 15rem;
-    margin-top: -7vh;
+    width: 70%;
+    max-width: 12rem;
+    max-height: 20vh;
+    margin-top: 0;
     object-fit: contain;
 }
 
