@@ -134,13 +134,13 @@ function endRound() {
     if (score >= highscore) {
 
         document.getElementById("roundEndText").textContent =
-            "Neuer Highscore!";
+            "New High Score!";
 
     }
     else {
 
         document.getElementById("roundEndText").textContent =
-            "Kein neuer Highscore";
+            "No New High Score";
 
     }
 
@@ -150,9 +150,9 @@ function endRound() {
         game.getElementsByClassName("item")[0].remove();
     }
 
-    document.getElementById("roundEndText").textContent = "Runde beendet!";
+    document.getElementById("roundEndText").textContent = "Round Over!";
     document.getElementById("roundEndText").style.display = "block";
-    document.getElementById("startButton").textContent = "NEUE RUNDE";
+    document.getElementById("startButton").textContent = "PLAY AGAIN";
     document.getElementById("startScreen").style.display = "flex";
 
 }
