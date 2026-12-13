@@ -60,9 +60,9 @@ body {
 
 #instructions {
     width: 70%;
-    max-width: 12rem;
-    max-height: 20vh;
-    margin-top: 0;
+    max-width: 14rem;
+    max-height: 21vh;
+    margin-top: -6vh;
     object-fit: contain;
 }
 
